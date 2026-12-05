@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/apoiar.css">
-    <title>Espaço Mulher São Gabriel</title>
+    <title>Como Ajudar - Espaço Mulher São Gabriel</title>
     <link rel="icon" href="../img/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
     <!-- Google tag (gtag.js) -->
@@ -20,92 +20,121 @@
 </head>
 <body>
 
-<header>
-      <div class="container header-container">            
-        <a href="../index.html" class="marca">
-        <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
-        <span class="marca-texto">
-        <span class="logo">Espaço Mulher</span>
-        <span class="subtitulo">São Gabriel · Ba</span>
-        </span>
-        </a>
-        <nav id="nav">
-          <ul class="menu" id="menu">
-            <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
-            <li><a href="../index.html" class="ativo">Home</a></li>
-            <li><a href="quem-somos.html">Quem somos</a></li>
-            <li><a href="parceiros.html">Parceiros</a></li>
-            <li><a href="noticias.html">Notícias</a></li>
-            <li><a href="transparencia.html">Transparência</a></li>
-            <li><a href="contato.html">Contato</a></li>
-            <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
-          </ul>
-          <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
-            ☰
-          </button>
-        </nav>
-    </div>
-</header>
-
-<main>
-    <section class="secao-apoiar">
-      <div class="container">
-        <div class="apoiar-header">
-          <h1>Como ajudar</h1>
-          <p>Existem várias formas de fazer parte da rede de cuidado do Espaço Mulher.</p>
+    <header>
+        <div class="container header-container">            
+            <a href="../index.html" class="marca">
+                <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
+                <span class="marca-texto">
+                    <span class="logo">Espaço Mulher</span>
+                    <span class="subtitulo">São Gabriel · Ba</span>
+                </span>
+            </a>
+            <nav id="nav">
+                <ul class="menu" id="menu">
+                    <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="quem-somos.html">Quem somos</a></li>
+                    <li><a href="parceiros.html">Parceiros</a></li>
+                    <li><a href="noticias.html">Notícias</a></li>
+                    <li><a href="transparencia.html">Transparência</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
+                </ul>
+                <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
+                    ☰
+                </button>
+            </nav>
         </div>
-  
-        <div class="apoiar-opcoes">
-          <div class="apoiar-opcao">
-            <h3>Doação via PIX</h3>
-            <p>Contribua com qualquer valor. Cada real ajuda a custear deslocamento, materiais de oficina e ações de acolhimento.</p>
-          </div>
-          <div class="apoiar-opcao">
-            <h3>Parcerias institucionais</h3>
-            <p>Empresas e órgãos públicos podem firmar parcerias de patrocínio, doação de materiais ou apoio técnico.</p>
-            <a href="contato.html" class="btn">Quero ser parceiro</a>
-          </div>
-          <div class="apoiar-opcao">
-            <h3>Voluntariado</h3>
-            <p>Ofereça seu tempo e conhecimento em oficinas, rodas de conversa ou apoio administrativo.</p>
-            <a href="contato.html" class="btn">Quero ser voluntária(o)</a>
-          </div>
+    </header>
+
+    <main>
+        <!-- Cabeçalho da Página -->
+        <section class="apoiar-hero">
+            <div class="container">
+                <span class="eyebrow">Apoie nossa missão</span>
+                <h1>Como ajudar</h1>
+                <p class="apoiar-intro">Existem várias formas de fazer parte da rede de cuidado do Espaço Mulher.</p>
+            </div>
+        </section>
+
+        <!-- Conteúdo Principal em 2 Colunas -->
+        <section class="secao-apoiar">
+            <div class="container">
+                <div class="apoiar-layout">
+
+                    <!-- Coluna Esquerda: Card Principal PIX -->
+                    <div class="pix-card-principal">
+                        <span class="eyebrow">Contribuição direta</span>
+                        <h2>Doação via PIX</h2>
+                        <p class="pix-descricao">Contribua com qualquer valor. Cada real ajuda a custear deslocamento, materiais de oficina e ações de acolhimento.</p>
+
+                        <div class="pix-bloco-escolha">
+                            <span class="pix-label-topo">Escolha um valor</span>
+                            <div class="pix-valores">
+                                <button type="button" class="pix-valor-btn" data-valor="20">R$ 20</button>
+                                <button type="button" class="pix-valor-btn" data-valor="50">R$ 50</button>
+                                <button type="button" class="pix-valor-btn" data-valor="100">R$ 100</button>
+                            </div>
+                        </div>
+
+                        <div class="pix-valor-custom">
+                            <label for="pix-valor-input">Ou digite outro valor:</label>
+                            <input type="number" id="pix-valor-input" placeholder="Ex: 35" min="1" step="0.01">
+                        </div>
+
+                        <button type="button" id="pix-gerar-btn">Gerar QR Code</button>
+
+                        <!-- Box Tracejado de Resultado do PIX -->
+                        <div id="pix-resultado" class="pix-resultado" style="display:none;">
+                            <div class="pix-resultado-grid">
+                                <div class="pix-qr-box">
+                                    <div id="pix-qrcode"></div>
+                                </div>
+                                <div class="pix-dados-box">
+                                    <strong>Espaço Mulher São Gabriel</strong>
+                                    <span class="pix-cnpj">CNPJ: 43.455.446/0001-13</span>
+                                    <div class="pix-copia-cola">
+                                        <span id="pix-payload-texto"></span>
+                                        <button type="button" id="pix-copiar-payload">Copiar código PIX</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Parcerias e Voluntariado -->
+                    <div class="apoiar-coluna-direita">
+                        <div class="apoiar-opcao">
+                            <h3>Parcerias institucionais</h3>
+                            <p>Empresas e órgãos públicos podem firmar parcerias de patrocínio, doação de materiais ou apoio técnico.</p>
+                            <a href="contato.html" class="btn-apoiar-solido">Quero ser parceiro</a>
+                        </div>
+
+                        <div class="apoiar-opcao">
+                            <h3>Voluntariado</h3>
+                            <p>Ofereça seu tempo e conhecimento em oficinas, rodas de conversa ou apoio administrativo.</p>
+                            <a href="contato.html" class="btn-apoiar-contorno">Quero ser voluntária(o)</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Espaço Mulher São Gabriel</p>
         </div>
-  <div class="pix-dinamico">
-  <h3>Escolha um valor</h3>
-  <div class="pix-valores">
-    <button class="pix-valor-btn" data-valor="20">R$ 20</button>
-    <button class="pix-valor-btn" data-valor="50">R$ 50</button>
-    <button class="pix-valor-btn" data-valor="100">R$ 100</button>
-  </div>
+    </footer>
 
-  <div class="pix-valor-custom">
-    <label for="pix-valor-input">Ou digite outro valor:</label>
-    <input type="number" id="pix-valor-input" placeholder="Ex: 35" min="1" step="0.01">
-    <button id="pix-gerar-btn">Gerar QR Code</button>
-  </div>
+    <!-- Biblioteca pra desenhar o QR Code -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="../javascript/base.js"></script>
+    <script src="../javascript/apoiar.js"></script>
 
-  <div id="pix-resultado" class="pix-resultado" style="display:none;">
-    <div id="pix-qrcode"></div>
-    <p>Ou copie o código:</p>
-    <div class="pix-copia-cola">
-      <span id="pix-payload-texto"></span>
-      <button id="pix-copiar-payload">Copiar</button>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-</main>
-
-<footer>
-  <div class="container">
-    <p>© 2026 Espaço Mulher São Gabriel</p>
-  </div>
-</footer>
-<!-- Biblioteca pra desenhar o QR Code -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="../javascript/base.js"></script>
-<script src="../javascript/apoiar.js"></script>
+    <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
 </body>
 </html>
