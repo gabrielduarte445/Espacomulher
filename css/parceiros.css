@@ -1,251 +1,204 @@
-@media (max-width: 380px) {
-  .banner-content h1 {
-    font-size: 24px;
-  }
-  .banner-content p {
-    font-size: 14.5px;
-  }
-  .btn, .btn-destaque {
-    padding: 12px 20px;
-    font-size: 11.5px;
-  }
-  .container {
-    width: 94%;
-    padding: 0 12px;
-  }
-  h2 {
-    font-size: 19px;
-  }
-}
-@media (max-width: 768px) {
-  .link-rede,
-  .noticia-link,
-  .acordeon-titulo {
-    min-height: 44px;
-    display: flex;
-    align-items: center;
-  }
-  footer a {
-    display: inline-block;
-    padding: 6px 4px;
-  }
-   .cta, .secao-apoiar, .contato-formulario {
-    padding-bottom: 90px; /* espaço extra pro whatsapp não cobrir o conteúdo */
-  }
+
+.parceiros-hero {
+  background: linear-gradient(180deg, var(--creme) 0%, #FFFFFF 100%);
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--borda);
 }
 
+.parceiros-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
 
-@media(max-width:768px){
-.header-container {
-    flex-wrap: nowrap; 
+.parceiros-hero .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--dourado);
+}
+
+.parceiros-hero h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  margin-bottom: 16px;
+}
+
+.parceiros-intro {
+  max-width: 680px;
+  font-size: 16.5px;
+  color: var(--textosecundario);
+  line-height: 1.7;
+}
+
+.parceiros-conteudo {
+  padding: 48px 0 90px;
+}
+
+.parceiros-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 48px;
+}
+
+.filtro-btn {
+  background-color: var(--rosa-suave);
+  color: var(--textoprincipal);
+  border: 1px solid transparent;
+  border-radius: 50px;
+  padding: 9px 20px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filtro-btn:hover {
+  border-color: var(--rosa);
+  color: var(--azul);
+}
+
+.filtro-btn.ativo {
+  background-color: var(--azul);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(190, 29, 102, 0.2);
+}
+
+.parceiros-categoria {
+  margin-bottom: 52px;
+}
+
+.parceiros-categoria h2 {
+  font-size: 23px;
+  color: var(--azul-escuro);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.parceiros-categoria h2::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--rosa);
+  flex-shrink: 0;
+}
+
+.parceiros-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.parceiro-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: 0 4px 16px rgba(109, 23, 60, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.parceiro-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-suave);
+  border-color: rgba(241, 61, 140, 0.4);
+}
+
+/* Caixa da Logo ou Iniciais */
+.parceiro-midia {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  border-radius: 10px;
+  background-color: var(--rosa-suave);
+  border: 1px solid rgba(190, 29, 102, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+}
+
+.parceiro-midia img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+}
+
+.parceiro-iniciais {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--azul);
+  letter-spacing: 0.5px;
+}
+
+/* Textos do Card */
+.parceiro-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.parceiro-info strong {
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--textoprincipal);
+  line-height: 1.35;
+}
+
+.parceiro-desc {
+  font-size: 13.5px;
+  color: var(--textosecundario);
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .parceiros-lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .parceiros-hero {
+    padding: 44px 0 32px;
   }
 
-  #nav {
-    display: contents; 
+  .parceiros-conteudo {
+    padding: 32px 0 90px; /* Espaço extra no rodapé para o botão do WhatsApp */
   }
 
-   body {
-    overflow-x: hidden;
-  }
-  .menu-backdrop {
-    position: fixed;
-    inset: 0;
-    background: rgba(16, 26, 66, 0.55);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-    z-index: 1998;
+  .parceiros-filtros {
+    gap: 8px;
+    margin-bottom: 36px;
   }
 
-  .menu-backdrop.active {
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  /* Painel lateral */
-  .menu {
-    position: fixed;
-    top: 0;
-    right: 0;
-    height: 100vh;
-    width: 78%;
-    max-width: 320px;
-    background: var(--azul-escuro, #101A42);
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: stretch;
-    gap: 0;
-    padding: 70px 0 30px;
-    transform: translateX(100%);
-    transition: transform 0.35s ease;
-    z-index: 1999;
-    overflow-y: auto;
-    box-shadow: -10px 0 30px rgba(0,0,0,0.25);
-  }
-
-  .menu.active {
-    transform: translateX(0);
-  }
-
-  .menu li {
-    width: 100%;
-  }
-
-  .menu a {
-    display: block;
-    padding: 16px 28px;
-    color: rgba(255,255,255,0.88);
-    font-size: 15px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-  }
-
-  .menu a::after {
-    display: none;
-  }
-
-  .menu a:hover,
-  .menu a.ativo {
-    background: rgba(255,255,255,0.08);
-    color: #FF9FC4;
-  }
-
-  .menu-cta-mobile {
-    display: block;
-    margin: 20px 28px 0;
-    background: var(--rosa, #E31C6B) !important;
-    color: #fff !important;
-    text-align: center;
-    border-radius: 6px;
-    padding: 14px !important;
-  }
-
-  
-  .menu-fechar {
-    display: block;
-    position: absolute;
-    top: 20px;
-    right: 24px;
-    background: none;
-    border: none;
-    color: #fff;
-    font-size: 22px;
-    cursor: pointer;
-    padding: 4px 8px;
-  }
-
-  .parceiros-destaque {
-    grid-template-columns: 1fr;
+  .filtro-btn {
+    font-size: 12px;
+    padding: 8px 14px;
   }
 
   .parceiros-lista {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
- 
-  .menu-simbolo {
-    display: block;
+
+  .parceiro-card {
+    padding: 16px;
   }
-    .logo{
-        font-size: 24px;
-    }
-    .banner{
-        height: 70vh;
-        text-align: center;
-    }
-    .banner-content{
-        max-width: 100%;
-    }
-    .banner-content h1{
-        font-size: 26px;
-        text-align: center;
-    }
-    .banner-content p{
-    font-size: 16px;
-    }
-    section{
-        padding: 50px 0;
-    }
-    .cards{
-        flex-direction: column;
-    }
-    h1{
-        font-size: 24px;
-    }
-    h2{
-        font-size: 20px;
-    }
-    p{
-        font-size: 16px;
-    }
-    .whatsapp-btn {
-        bottom: 20px;
-        right: 20px;
-        width: 50px;
-        height: 50px;
-    }
-    .whatsapp-btn img {
-        width: 30px;
-    }
-    /*pagina transparência*/
-        .secao-transparencia {
-        padding: 60px 0;
-    }
-    
-    .transparencia-header h1 {
-        font-size: 2.2rem;
-    }
-
-     .acordeon-conteudo {
-        padding: 15px;
-    }
-    
-    .lista-downloads li {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        padding: 16px;
-    }
-    
-    .lista-downloads li:hover {
-        transform: none; /* Desativa o deslocamento lateral no mobile */
-    }
-
-    .doc-nome {
-        padding-right: 0;
-        font-size: 13px;
-        line-height: 1.5;
-    }
-
-    .btn-download {
-        width: 100%; /* No mobile ele vira um bloco inteiro confortável para o clique */
-        padding: 10px;
-    }
-        .contato-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-    
-    .contato-formulario {
-        padding: 25px;
-    }
-    
-    .contato-header h1 {
-        font-size: 2.2rem;
-    }
-   /*Noticias mobile*/
-    .noticia-card {
-        grid-template-columns: 1fr;
-    }
-    .noticia-imagem img {
-        aspect-ratio: 16/9;
-    }
-    .noticia-conteudo {
-        padding: 18px;
-    }
-    .noticia-destaque .noticia-conteudo {
-        padding: 18px;
-    }
 }
-

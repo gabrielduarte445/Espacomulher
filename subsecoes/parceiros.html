@@ -13,167 +13,302 @@
     <header>
         <div class="container header-container">            
             <a href="../index.html" class="marca">
-            <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
-            <span class="marca-texto">
-            <span class="logo">Espaço Mulher</span>
-            <span class="subtitulo">São Gabriel · Ba</span>
-            </span>
+                <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
+                <span class="marca-texto">
+                    <span class="logo">Espaço Mulher</span>
+                    <span class="subtitulo">São Gabriel · Ba</span>
+                </span>
             </a>
-        <nav id="nav">
-        <ul class="menu" id="menu">
-            <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="../paginamanutencao.html">Quem somos</a></li>
-            <li><a href="../paginamanutencao.html" class="ativo">Parceiros</a></li>
-            <li><a href="noticias.html">Notícias</a></li>
-            <li><a href="transparencia.html">Transparência</a></li>
-            <li><a href="contato.html">Contato</a></li>
-            <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
-        </ul>
-        <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">☰</button>
-        </nav>
+            <nav id="nav">
+                <ul class="menu" id="menu">
+                    <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../paginamanutencao.html">Quem somos</a></li>
+                    <li><a href="parceiros.html" class="ativo">Parceiros</a></li>
+                    <li><a href="noticias.html">Notícias</a></li>
+                    <li><a href="transparencia.html">Transparência</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
+                </ul>
+                <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">☰</button>
+            </nav>
         </div>
     </header>
+
     <main>
-    <section class="parceiros">
-        <div class="container">
-            <span class="eyebrow">Quem torna isso possível</span>
-            <h2>Nossos parceiros</h2>
-            <p class="parceiros-intro">O Espaço Mulher só existe graças ao apoio de empresas, profissionais e pessoas que acreditam na nossa causa. Aqui estão todos que caminham com a gente.</p>
-
-            <div class="parceiros-categoria">
-                <h3>Convênio institucional</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <img src="../img/fai-faculdade.png" alt="Logo FAI Faculdade" class="parceiro-logo-mini">
-                        <strong>FAI Faculdade</strong>
-                        <span class="parceiro-desc">Cessão de estagiários dos cursos de fisioterapia, psicologia, agronomia e nutrição</span>
-                    </li>
-                </ul>
+        <!-- Cabeçalho da Página com fundo suave -->
+        <section class="parceiros-hero">
+            <div class="container">
+                <span class="eyebrow">Quem torna isso possível</span>
+                <h1>Nossos parceiros</h1>
+                <p class="parceiros-intro">O Espaço Mulher só existe graças ao apoio de empresas, profissionais e pessoas que acreditam na nossa causa. Aqui estão todos que caminham com a gente.</p>
             </div>
+        </section>
 
-            <div class="parceiros-categoria">
-                <h3>Apoio financeiro mensal</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <img src="../img/casa-medeiros.png" alt="Logo Casa Medeiros" class="parceiro-logo-mini">
-                        <strong>Casa Medeiros</strong>
-                    </li>
-                    <li>
-                        <img src="../img/ireluz.png" alt="Logo Ireluz" class="parceiro-logo-mini">
-                        <strong>Ireluz</strong>
-                    </li>
-                    <li>
-                        <img src="../img/alfe-materiais-construcao.png" alt="Logo Alfe Material de Construção" class="parceiro-logo-mini">
-                        <strong>Alfe Material de Construção</strong>
-                    </li>
-                    <li>
-                        <img src="../img/portal-cosmeticos.png" alt="Logo Portal Cosméticos" class="parceiro-logo-mini">
-                        <strong>Portal Cosméticos</strong>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">A</div>
-                        <strong>Dra. Ana Paula Seixas</strong>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">J</div>
-                        <strong>Dra. Juliana Melo</strong>
-                    </li>
-                </ul>
+        <section class="parceiros-conteudo">
+            <div class="container">
+                
+                <!-- Botões de Filtro -->
+                <div class="parceiros-filtros" role="tablist" aria-label="Filtrar parceiros por categoria">
+                    <button class="filtro-btn ativo" data-filtro="todos">Todos os parceiros</button>
+                    <button class="filtro-btn" data-filtro="convenio">Convênio institucional</button>
+                    <button class="filtro-btn" data-filtro="financeiro">Apoio financeiro mensal</button>
+                    <button class="filtro-btn" data-filtro="servicos">Apoio em serviços e estrutura</button>
+                    <button class="filtro-btn" data-filtro="doacoes">Doações</button>
+                    <button class="filtro-btn" data-filtro="comunicacao">Comunicação e divulgação</button>
+                    <button class="filtro-btn" data-filtro="terapeutas">Terapeutas voluntárias</button>
+                    <button class="filtro-btn" data-filtro="cultura">Arte e cultura</button>
+                </div>
+
+                <!-- Categoria: Convênio Institucional -->
+                <div class="parceiros-categoria" data-categoria="convenio">
+                    <h2>Convênio institucional</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/fai-faculdade.png" alt="Logo FAI Faculdade">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>FAI Faculdade</strong>
+                                <span class="parceiro-desc">Cessão de estagiários dos cursos de fisioterapia, psicologia, agronomia e nutrição</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Apoio Financeiro Mensal -->
+                <div class="parceiros-categoria" data-categoria="financeiro">
+                    <h2>Apoio financeiro mensal</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/casa-medeiros.png" alt="Logo Casa Medeiros">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Casa Medeiros</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/ireluz.png" alt="Logo Ireluz">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Ireluz</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/alfe-materiais-construcao.png" alt="Logo Alfe Material de Construção">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Alfe Material de Construção</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/portal-cosmeticos.png" alt="Logo Portal Cosméticos">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Portal Cosméticos</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">AS</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Dra. Ana Paula Seixas</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">JM</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Dra. Juliana Melo</strong>
+                                <span class="parceiro-desc">Apoio financeiro mensal</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Apoio em Serviços e Estrutura -->
+                <div class="parceiros-categoria" data-categoria="servicos">
+                    <h2>Apoio em serviços e estrutura</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/vivendas.png" alt="Logo Supermercado Vivendas">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Supermercado Vivendas</strong>
+                                <span class="parceiro-desc">Pagamento de água e luz do Espaço</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/datasystem.png" alt="Logo Datasystem Internet">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Datasystem Internet</strong>
+                                <span class="parceiro-desc">Rogério Schimit — conexão de internet</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Doações -->
+                <div class="parceiros-categoria" data-categoria="doacoes">
+                    <h2>Doações</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/moveisirmaorosa.png" alt="Logo Móveis Irmãos Rosa">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Móveis Irmãos Rosa</strong>
+                                <span class="parceiro-desc">Doação de móveis</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">JC</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>João Carlos</strong>
+                                <span class="parceiro-desc">Material de construção e doação de móveis</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Comunicação e Divulgação -->
+                <div class="parceiros-categoria" data-categoria="comunicacao">
+                    <h2>Comunicação e divulgação</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <img src="../img/radio-liderlogo.png" alt="Logo Rádio Líder FM 103.7">
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Rádio Líder FM 103.7</strong>
+                                <span class="parceiro-desc">Apoio e divulgação de eventos</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">AD</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Amanda Dourado</strong>
+                                <span class="parceiro-desc">Radialista — apoio e divulgação de eventos</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Terapeutas Voluntárias -->
+                <div class="parceiros-categoria" data-categoria="terapeutas">
+                    <h2>Terapeutas voluntárias</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">LM</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Lieci Mendes</strong>
+                                <span class="parceiro-desc">Terapeuta voluntária</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">EG</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Elane Gama</strong>
+                                <span class="parceiro-desc">Terapeuta voluntária</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">V</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Valmira</strong>
+                                <span class="parceiro-desc">Terapeuta voluntária</span>
+                            </div>
+                        </li>
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">RP</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Renata Pereira</strong>
+                                <span class="parceiro-desc">Terapeuta voluntária</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Categoria: Arte e Cultura -->
+                <div class="parceiros-categoria" data-categoria="cultura">
+                    <h2>Arte e cultura</h2>
+                    <ul class="parceiros-lista">
+                        <li class="parceiro-card">
+                            <div class="parceiro-midia">
+                                <span class="parceiro-iniciais">LR</span>
+                            </div>
+                            <div class="parceiro-info">
+                                <strong>Lívia Ramayana</strong>
+                                <span class="parceiro-desc">Cantora</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
             </div>
-
-            <div class="parceiros-categoria">
-                <h3>Apoio em serviços e estrutura</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <img src="../img/vivendas.png" alt="Logo Catarina Supermercado" class="parceiro-logo-mini">
-                        <strong>Supermercado Vivendas</strong>
-                        <span class="parceiro-desc">Pagamento de água e luz do Espaço</span>
-                    </li>
-                    <li>
-                        <img src="../img/datasystem.png" alt="Logo Datasystem Internet" class="parceiro-logo-mini">
-                        <strong>Datasystem Internet</strong>
-                        <span class="parceiro-desc">Rogério Schimit — conexão de internet</span>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="parceiros-categoria">
-                <h3>Doações</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <img src="../img/moveisirmaorosa.png" alt="Logo Móveis Irmãos Rosa" class="parceiro-logo-mini">
-                        <strong>Móveis Irmãos Rosa</strong>
-                        <span class="parceiro-desc">Doação de móveis</span>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">J</div>
-                        <strong>João Carlos</strong>
-                        <span class="parceiro-desc">Material de construção e doação de móveis</span>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="parceiros-categoria">
-                <h3>Comunicação e divulgação</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <img src="../img/radio-liderlogo.png" alt="Logo Rádio Líder FM 103.7" class="parceiro-logo-mini">
-                        <strong>Rádio Líder FM 103.7</strong>
-                        <span class="parceiro-desc">Apoio e divulgação de eventos</span>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">A</div>
-                        <strong>Amanda Dourado</strong>
-                        <span class="parceiro-desc">Radialista — apoio e divulgação de eventos</span>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="parceiros-categoria">
-                <h3>Terapeutas voluntárias</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <div class="parceiro-sem-logo">L</div>
-                        <strong>Lieci Mendes</strong>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">E</div>
-                        <strong>Elane Gama</strong>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">V</div>
-                        <strong>Valmira</strong>
-                    </li>
-                    <li>
-                        <div class="parceiro-sem-logo">R</div>
-                        <strong>Renata Pereira</strong>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="parceiros-categoria">
-                <h3>Arte e cultura</h3>
-                <ul class="parceiros-lista">
-                    <li>
-                        <div class="parceiro-sem-logo">L</div>
-                        <strong>Lívia Ramayana</strong>
-                        <span class="parceiro-desc">Cantora</span>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
-    </section>
+        </section>
     </main>
+
     <footer>
         <div class="container">
             <p>© 2026 Espaço Mulher São Gabriel</p>
         </div>
     </footer>
+
     <script src="../javascript/base.js"></script>
+    <script>
+        // Script simples para filtrar as categorias ao clicar nas pílulas
+        document.addEventListener('DOMContentLoaded', () => {
+            const botoes = document.querySelectorAll('.filtro-btn');
+            const categorias = document.querySelectorAll('.parceiros-categoria');
+
+            botoes.forEach(botao => {
+                botao.addEventListener('click', () => {
+                    botoes.forEach(b => b.classList.remove('ativo'));
+                    botao.classList.add('ativo');
+
+                    const filtro = botao.getAttribute('data-filtro');
+
+                    categorias.forEach(categoria => {
+                        if (filtro === 'todos' || categoria.getAttribute('data-categoria') === filtro) {
+                            categoria.style.display = 'block';
+                        } else {
+                            categoria.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
     <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
     </a>
 </body>
 </html>
