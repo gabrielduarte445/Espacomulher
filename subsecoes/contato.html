@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/contato.css">
-    <title>Espaço Mulher São Gabriel</title>
+    <title>Contato - Espaço Mulher São Gabriel</title>
     <link rel="icon" href="../img/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
     <!-- Google tag (gtag.js) -->
@@ -20,123 +21,169 @@
 </head>
 <body>
 
-<header>
-    <div class="container header-container">          
-        <a href="../index.html" class="marca">
-        <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
-        <span class="marca-texto">
-        <span class="logo">Espaço Mulher</span>
-        <span class="subtitulo">São Gabriel · Ba</span>
-        </span>
-        </a>
-        <nav id="nav">
-        <ul class="menu" id="menu">
-            <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
-            <li><a href="../index.html" class="ativo">Home</a></li>
-            <li><a href="quem-somos.html">Quem somos</a></li>
-            <li><a href="parceiros.html">Parceiros</a></li>
-            <li><a href="noticias.html">Notícias</a></li>
-            <li><a href="transparencia.html">Transparência</a></li>
-            <li><a href="contato.html">Contato</a></li>
-            <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
-        </ul>
-        <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
-            ☰
-        </button>
-        </nav>
-    </div>
-</header>
+    <header>
+        <div class="container header-container">          
+            <a href="../index.html" class="marca">
+                <img src="../img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
+                <span class="marca-texto">
+                    <span class="logo">Espaço Mulher</span>
+                    <span class="subtitulo">São Gabriel · Ba</span>
+                </span>
+            </a>
+            <nav id="nav">
+                <ul class="menu" id="menu">
+                    <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="quem-somos.html">Quem somos</a></li>
+                    <li><a href="parceiros.html">Parceiros</a></li>
+                    <li><a href="noticias.html">Notícias</a></li>
+                    <li><a href="transparencia.html">Transparência</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                    <li><a href="apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
+                </ul>
+                <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
 
-<main class="main-contato">
-    <section class="secao-contato">
-        <div class="container">
-            <div class="contato-header">
+    <main class="main-contato">
+        <!-- Cabeçalho da Página -->
+        <section class="contato-hero">
+            <div class="container">
+                <span class="eyebrow">Atendimento &amp; Parcerias</span>
                 <h1>Fale com a gente</h1>
-                <p>Entre em contato com o Espaço Mulher São Gabriel. Estamos aqui para ouvir você, acolher e construir caminhos juntos.</p>
+                <p class="contato-intro">Entre em contato com o Espaço Mulher São Gabriel. Estamos aqui para ouvir você, acolher e construir caminhos juntos.</p>
             </div>
-            
-            <div class="contato-grid">
+        </section>
 
-                <div class="contato-info">
-                    <div class="info-bloco">
-                        <h3>Canais de atendimento</h3>
-                        <p class="info-item">📩<strong>Mail:</strong><a href="mailto:espacomulhersaogabriel@gmail.com">espacomulhersaogabriel@gmail.com</a></p>
-                        <p class="info-item">☎️<strong>Telefone:</strong> <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank">(74)99963-1468</a></p>
-                        <p class="info-item">🗺️<strong>Localização:</strong></p>
+        <!-- Conteúdo em Duas Colunas -->
+        <section class="secao-contato">
+            <div class="container">
+                <div class="contato-grid">
+
+                    <!-- Coluna Esquerda: Canais de Atendimento -->
+                    <div class="contato-card-info">
+                        <h2>Canais de atendimento</h2>
+
+                        <div class="canal-lista">
+                            <div class="canal-item">
+                                <span class="canal-icone"><i class="fa-regular fa-envelope"></i></span>
+                                <div class="canal-detalhes">
+                                    <span class="canal-label">E-mail</span>
+                                    <a href="mailto:espacomulhersaogabriel@gmail.com" class="canal-valor">espacomulhersaogabriel@gmail.com</a>
+                                    <button type="button" class="btn-copiar-email" id="btnCopiarEmail" data-email="espacomulhersaogabriel@gmail.com">Copiar e-mail</button>
+                                </div>
+                            </div>
+
+                            <div class="canal-item">
+                                <span class="canal-icone"><i class="fa-solid fa-phone"></i></span>
+                                <div class="canal-detalhes">
+                                    <span class="canal-label">Telefone / WhatsApp</span>
+                                    <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" rel="noopener noreferrer" class="canal-valor">(74) 99963-1468</a>
+                                </div>
+                            </div>
+
+                            <div class="canal-item">
+                                <span class="canal-icone"><i class="fa-solid fa-location-dot"></i></span>
+                                <div class="canal-detalhes">
+                                    <span class="canal-label">Localização</span>
+                                    <p class="canal-valor">R. Honorino José da Silva, 79 — São Gabriel - BA, 44915-000</p>
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="mapa-embed">
-                        <iframe 
-                            src="https://www.google.com/maps?q=R.+Honorino+Jos%C3%A9+da+Silva,+79,+S%C3%A3o+Gabriel-BA,+44915-000&output=embed"
-                            width="100%" 
-                            style="border:0; border-radius: 8px;" 
-                            allowfullscreen="" 
-                            loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
+                            <iframe 
+                                src="https://www.google.com/maps?q=R.+Honorino+Jos%C3%A9+da+Silva,+79,+S%C3%A3o+Gabriel-BA,+44915-000&output=embed"
+                                width="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Mapa de localização do Espaço Mulher São Gabriel">
+                            </iframe>
+                        </div>
+
+                        <!-- Card compacto do Instagram -->
+                        <div class="instagram-box">
+                            <h3>Siga-nos no Instagram</h3>
+                            <p>Acompanhe nosso dia a dia e as ações da associação</p>
+                            <a href="https://www.instagram.com/espacomulhersaogabriel/" target="_blank" rel="noopener noreferrer" class="btn-instagram">Ver perfil</a>
                         </div>
                     </div>
-                    <div class="info-bloco">                        
-                    <section class="instagram-feed">
-                    <div class="container">
-                        <h2>Siga-nos no Instagram</h2>
-                        <p class="instagram-feed-subtitulo">Acompanhe nosso dia a dia e as ações da associação</p>
-                        <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
-                        <script src="https://elfsightcdn.com/platform.js" async></script>
-                        <div class="elfsight-app-3fe8704b-4110-4c3c-81be-b2e85f0c6941" data-elfsight-app-lazy></div>
+
+                    <!-- Coluna Direita: Formulário de Contato -->
+                    <div id="contato-formulario" class="contato-formulario">
+                        <form id="meuFormulario" class="form-contato">
+                            <h2>Envie uma mensagem</h2>
+
+                            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                            
+                            <div class="form-grupo">
+                                <label for="nome">Nome completo</label>
+                                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                            </div> 
+
+                            <div class="form-grupo">
+                                <label for="email">E-mail corporativo ou pessoal</label>
+                                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                            </div> 
+
+                            <div class="form-grupo">
+                                <label for="mensagem">Mensagem / Proposta de parceria</label>
+                                <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre sua dúvida, ideia de parceria ou como podemos ajudar..." required></textarea>
+                                <input type="hidden" name="_captcha" value="false">
+                            </div> 
+
+                            <button type="submit" id="btnEnviar" class="btn-enviar">Enviar mensagem</button>
+                            <p class="contato-aviso">Respondemos em até 2 dias úteis.</p>
+                        </form>
+
+                        <div id="mensagemSucesso" class="cartao-obrigado-dom" style="display: none;">
+                            <div class="icone-check">✓</div>
+                            <h2>Mensagem Enviada!</h2>
+                            <p class="subtitulo">Agradecemos o seu contato com o Espaço Mulher São Gabriel.</p>
+                            <p class="aviso">Respondemos em até <strong>2 dias úteis</strong>.</p>
+                            <button type="button" id="btnEnviarOutra" class="btn-voltar">Enviar outra mensagem</button>
+                        </div>
                     </div>
-                    </section>
-                    
-                    </div>
+
                 </div>
-    <div id="contato-formulario" class="contato-formulario">
-<!-- FORMULÁRIO (sem action/method locais para não dar erro 405) -->
-    <form id="meuFormulario" class="form-contato">
-        <h2>Envie uma mensagem</h2>
-
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        
-        <div class="form-grupo">
-            <!-- for="nome" aponta exatamente para id="nome" -->
-            <label for="nome">Nome Completo</label>
-            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-        </div> 
-
-        <div class="form-grupo">
-            <!-- for="email" aponta exatamente para id="email" -->
-            <label for="email">E-mail Corporativo ou Pessoal</label>
-            <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
-        </div> 
-
-        <div class="form-grupo">
-            <!-- for="mensagem" aponta exatamente para id="mensagem" -->
-            <label for="mensagem">Mensagem/ Proposta de parceria</label>
-            <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre sua dúvida, ideia de parceria ou como podemos ajudar..." required></textarea>
-            <input type="hidden" name="_captcha" value="false">
-        </div> 
-
-        <button type="submit" id="btnEnviar" class="btn-enviar">Enviar mensagem</button>
-        <p class="contato-aviso">Respondemos em até 2 dias úteis.</p>
-    </form>
-                <div id="mensagemSucesso" class="cartao-obrigado-dom" style="display: none;">
-                    <div class="icone-check">✓</div>
-                    <h2>Mensagem Enviada!</h2>
-                    <p class="subtitulo">Agradecemos o seu contato com o Espaço Mulher São Gabriel.</p>
-                    <p class="aviso">Respondemos em até <strong>2 dias úteis</strong>.</p>
-                    <button type="button" id="btnEnviarOutra" class="btn-voltar">Enviar outra mensagem</button>
-                    </div>
-                </div>
-
             </div>
+        </section>
+    </main>
 
+    <footer>
+        <div class="container">
+            <p>© 2026 Espaço Mulher São Gabriel</p>
         </div>
-    </section>
-</main>
+    </footer>
 
-<footer>
-    <div class="container">
-        <p>© 2026 Espaço Mulher São Gabriel</p>
-    </div>
-</footer>
-<script src="../javascript/base.js"></script>
-<script src="../javascript/contato.js"></script>
+    <script src="../javascript/base.js"></script>
+    <script src="../javascript/contato.js"></script>
+    <script>
+        // Botão para copiar o e-mail rapidamente
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnCopiar = document.getElementById('btnCopiarEmail');
+            if (btnCopiar) {
+                btnCopiar.addEventListener('click', () => {
+                    const email = btnCopiar.getAttribute('data-email');
+                    navigator.clipboard.writeText(email).then(() => {
+                        const textoOriginal = btnCopiar.textContent;
+                        btnCopiar.textContent = 'E-mail copiado!';
+                        setTimeout(() => {
+                            btnCopiar.textContent = textoOriginal;
+                        }, 2200);
+                    });
+                });
+            }
+        });
+    </script>
+
+    <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
 </body>
 </html>

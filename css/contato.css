@@ -1,92 +1,197 @@
+.contato-hero {
+  background: linear-gradient(180deg, var(--creme) 0%, #FFFFFF 100%);
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.contato-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contato-hero .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--dourado);
+}
+
+.contato-hero h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  margin-bottom: 16px;
+}
+
+.contato-intro {
+  max-width: 600px;
+  font-size: 16.5px;
+  color: var(--textosecundario);
+  line-height: 1.7;
+}
+
 .secao-contato {
-  background-color: #FFFFFF;
-  padding: 80px 0;
-}
-
-.contato-header {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 60px auto;
-}
-
-.contato-header h1 {
-  font-size: 2.6rem;
-  color: var(--azul);
-  margin-bottom: 15px;
+  background-color: #FAFAFA;
+  padding: 56px 0 90px;
 }
 
 .contato-grid {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 50px;
-  max-width: 1000px;
-  margin: 0 auto;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
   align-items: start;
 }
 
-.contato-info {
+.contato-card-info,
+.contato-formulario {
+  background-color: #FFFFFF;
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 12px 32px rgba(109, 23, 60, 0.05);
+}
+
+.contato-card-info h2,
+.contato-formulario h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  color: var(--azul);
+  margin-bottom: 26px;
+}
+
+.canal-lista {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 22px;
+  margin-bottom: 24px;
 }
 
-.info-bloco h3 {
-  font-family: "Montserrat", sans-serif;
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--azul);
-  margin-bottom: 16px;
-  border-bottom: 2px solid var(--borda);
-  padding-bottom: 8px;
+.canal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
 }
 
-.info-item {
-  font-size: 15px;
-  color: var(--textoprincipal);
-  margin-bottom: 12px;
-  line-height: 1.6;
-}
-
-.info-item a {
+.canal-icone {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 10px;
+  background-color: var(--rosa-suave);
+  border: 1px solid rgba(190, 29, 102, 0.12);
   color: var(--rosa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  margin-top: 2px;
+}
+
+.canal-detalhes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.canal-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--textosecundario);
+}
+
+.canal-valor {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--textoprincipal);
   text-decoration: none;
-  font-weight: 500;
+  line-height: 1.5;
+  word-break: break-word;
+  transition: color 0.2s ease;
 }
 
-.info-item a:hover {
+a.canal-valor:hover {
+  color: var(--rosa);
+}
+
+.btn-copiar-email {
+  margin-top: 4px;
+  background-color: var(--rosa-suave);
   color: var(--azul);
-  text-decoration: underline;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
+.btn-copiar-email:hover {
+  background-color: var(--azul);
+  color: #FFFFFF;
+}
+
+/* Mapa */
 .mapa-embed {
   width: 100%;
+  border-radius: 12px;
   overflow: hidden;
-  border-radius: 8px;
-  margin-top: 8px;
+  border: 1px solid var(--borda);
+  margin-bottom: 22px;
 }
 
 .mapa-embed iframe {
   display: block;
   width: 100%;
-  height: 180px;
+  height: 185px;
 }
 
-/* Formulário */
-.contato-formulario {
-  background-color: #FBFBFF;
+
+.instagram-box {
+  background-color: var(--creme);
   border: 1px solid var(--borda);
-  padding: 40px;
-  border-radius: 8px;
-  box-shadow: var(--sombra-suave);
-  border-top: 4px solid var(--rosa);
+  border-radius: 12px;
+  padding: 20px 22px;
 }
 
-.contato-formulario h2 {
+.instagram-box h3 {
   font-family: "Montserrat", sans-serif;
-  font-size: 1.4rem;
+  font-size: 15px;
   font-weight: 700;
   color: var(--textoprincipal);
-  margin-bottom: 25px;
+  margin-bottom: 4px;
+}
+
+.instagram-box p {
+  font-size: 13.5px;
+  color: var(--textosecundario);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.btn-instagram {
+  display: inline-block;
+  padding: 9px 22px;
+  background-color: #FFFFFF;
+  color: var(--azul);
+  border: 1px solid rgba(190, 29, 102, 0.35);
+  border-radius: 50px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-instagram:hover {
+  background-color: var(--azul);
+  color: #FFFFFF;
+  border-color: var(--azul);
 }
 
 .form-grupo {
@@ -97,28 +202,33 @@
 }
 
 .form-grupo label {
-  font-size: 13px;
+  font-size: 11.5px;
   font-weight: 700;
   color: var(--textoprincipal);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.6px;
 }
 
 .form-grupo input,
 .form-grupo textarea {
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
-  padding: 12px 16px;
-  border: 1px solid #DCDCE6;
-  border-radius: 4px;
+  padding: 13px 16px;
+  border: 1px solid #E2DCE0;
+  border-radius: 10px;
   background-color: #FFFFFF;
   color: var(--textoprincipal);
-  transition: all 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
   width: 100%;
 }
 
+.form-grupo input::placeholder,
+.form-grupo textarea::placeholder {
+  color: #A0939B;
+}
+
 .form-grupo textarea {
-  min-height: 120px;
+  min-height: 145px;
   resize: vertical;
 }
 
@@ -126,65 +236,76 @@
 .form-grupo textarea:focus {
   outline: none;
   border-color: var(--rosa);
-  box-shadow: 0 0 0 3px rgba(227, 28, 107, 0.15);
+  box-shadow: 0 0 0 3px rgba(241, 61, 140, 0.14);
 }
 
 .btn-enviar {
   width: 100%;
-  margin-top: 10px;
+  margin-top: 6px;
+  border-radius: 50px;
+  padding: 15px 28px;
+  background-color: var(--rosa);
+  box-shadow: 0 8px 20px rgba(241, 61, 140, 0.25);
+}
+
+.btn-enviar:hover {
+  background-color: var(--rosa-escuro);
+  transform: translateY(-1px);
 }
 
 .contato-aviso {
   text-align: center;
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--textosecundario);
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
-/* Cartão de Sucesso DOM */
 .cartao-obrigado-dom {
   text-align: center;
-  padding: 30px 20px;
+  padding: 36px 20px;
   animation: fadeIn 0.4s ease-in-out;
 }
 
 .icone-check {
-  width: 60px;
-  height: 60px;
-  background-color: #fce7f3;
+  width: 64px;
+  height: 64px;
+  background-color: var(--rosa-suave);
   color: var(--azul);
   font-size: 28px;
-  font-weight: bold;
+  font-weight: 700;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px auto;
+  margin: 0 auto 20px;
 }
 
 .cartao-obrigado-dom .subtitulo {
-  font-size: 0.95rem;
+  font-size: 15px;
   color: var(--textoprincipal);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .cartao-obrigado-dom .aviso {
-  font-size: 0.85rem;
+  font-size: 13.5px;
   color: var(--textosecundario);
-  margin-bottom: 25px;
+  margin-bottom: 26px;
 }
 
 .btn-voltar {
   width: 100%;
-  padding: 12px;
-  background-color: var(--rosa-escuro);
-  color: #ffffff;
+  padding: 14px 24px;
+  background-color: var(--azul);
+  color: #FFFFFF;
   border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
+  border-radius: 50px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
   text-transform: uppercase;
-  transition: background-color 0.2s;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 .btn-voltar:hover {
@@ -202,14 +323,24 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 860px) {
   .contato-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contato-hero {
+    padding: 44px 0 32px;
   }
 
+  .secao-contato {
+    padding: 36px 0 90px; /* Espaço extra pro botão flutuante do WhatsApp */
+  }
+
+  .contato-card-info,
   .contato-formulario {
-    padding: 25px;
-    margin-bottom: 40px;
+    padding: 26px 20px;
   }
 }
