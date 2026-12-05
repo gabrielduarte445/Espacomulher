@@ -1,0 +1,41 @@
+.pagina-manutencao {
+  text-align: center;
+  padding: 100px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.pagina-manutencao h1,
+.pagina-manutencao h2 {
+  margin-bottom: 16px;
+  color: var(--azul);
+}
+
+.pagina-manutencao p {
+  margin-bottom: 28px;
+  color: var(--textosecundario);
+}
+
+.btn-voltar {
+  display: inline-block;
+  background-color: var(--rosa-escuro);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-voltar:hover {
+  background-color: var(--azul-escuro);
+  transform: translateY(-2px);
+}

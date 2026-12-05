@@ -1,92 +1,483 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 80px; /* altura aproximada do header sticky */
-}
-:root{
-  --azul: #be1d66;        /* cor principal - títulos, header, textos de destaque */
-  --azul-escuro: #6d173c; /* hover / fundos escuros - versão mais escura da principal */
-  --rosa: #F13D8C;        /* cor de ação - botões, links, CTAs */
-  --rosa-escuro: #D6237A; /* hover do botão de destaque */
-  --dourado: #B8912F;     /* mantido - explico abaixo */
-  --creme: #FDF3F7;        /* fundo alternativo, mais quente que branco puro */
-  --fundoprincipal: #FFFFFF;
-  --textoprincipal:  #2B2230; /* preto levemente puxado pro roxo, combina mais com rosa que preto puro */
-  --textosecundario: #6b5a63;
-  --textofooter:#f1f1f1;
-  --borda: rgba(27,42,99,0.12);
-  --sombra-suave: 0 10px 30px rgba(27,42,99,0.08);
-}
-body {
-    background-color: var(--fundoprincipal);  
-    font-family: "Montserrat", sans-serif;
-    line-height: 1.8;
-    color:var(--textoprincipal);
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+  scroll-padding-top: 80px;
 }
 
+:root {
+  --azul: #be1d66;
+  --azul-escuro: #6d173c;
+  --rosa: #F13D8C;
+  --rosa-escuro: #D6237A;
+  --rosa-suave: #FDEDF3;
+  --dourado: #B8912F;
+  --creme: #FDF3F7;
+  --fundoprincipal: #FFFFFF;
+  --textoprincipal: #2B2230;
+  --textosecundario: #6b5a63;
+  --textofooter: #f1f1f1;
+  --borda: rgba(190, 29, 102, 0.14);
+  --sombra-suave: 0 10px 30px rgba(109, 23, 60, 0.08);
+}
+
+body {
+  background-color: var(--fundoprincipal);
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  color: var(--textoprincipal);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+ul {
+  list-style: none;
+}
+
+/* =========================================
+   TIPOGRAFIA GLOBAL
+   ========================================= */
 h1, h2, h3 {
   font-family: "Playfair Display", serif;
   color: var(--azul);
   font-weight: 700;
   letter-spacing: -0.01em;
 }
-h1 { font-size: 34px; line-height: 1.25; }
-h2 { font-size: 26px; margin-bottom: 20px; }
-h3 { font-size: 19px; }
+
 h1 {
-  font-size: clamp(24px, 5vw + 1rem, 34px);
+  font-size: clamp(24px, 5vw + 1rem, 36px);
+  line-height: 1.25;
 }
+
 h2 {
   font-size: clamp(20px, 4vw + 0.5rem, 28px);
-}
-.banner-content h1 {
-  font-size: clamp(26px, 6vw + 1rem, 52px);
+  margin-bottom: 24px;
 }
 
-.pagina-titulo h1,
-.transparencia-header h1,
-.contato-header h1,
-.apoiar-header h1 {
-  font-size: 2.4rem;
+h3 {
+  font-size: 19px;
 }
 
-p { font-size: 16px; line-height: 1.75; color: var(--textosecundario); }
+p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--textosecundario);
+}
 
-main{
-    flex: 1;
+.eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--rosa);
+  margin-bottom: 8px;
 }
-.container{
-    width:90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-.container-texto {
-  max-width: 720px;
+
+/* =========================================
+   ESTRUTURA & BOTÕES GLOBAIS
+   ========================================= */
+.container {
+  width: 90%;
+  max-width: 1100px;
   margin: 0 auto;
-}
-section{
-    padding: 90px 0;
+  padding: 0 20px;
 }
 
-footer{
-    background-color: var(--azul-escuro);
-    color: var(--textofooter);
+section {
+  padding: 80px 0;
+}
+
+.btn,
+.btn-enviar,
+button[type="submit"] {
+  display: inline-block;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.btn {
+  background-color: var(--azul);
+  color: #fff;
+}
+
+.btn:hover {
+  background-color: var(--azul-escuro);
+  transform: translateY(-2px);
+}
+
+.btn-destaque,
+.btn-enviar {
+  background-color: var(--rosa);
+  color: #fff;
+  box-shadow: 0 12px 24px rgba(227, 28, 107, 0.25);
+}
+
+.btn-destaque:hover,
+.btn-enviar:hover {
+  background-color: var(--rosa-escuro);
+}
+
+/* =========================================
+   HEADER & NAVEGAÇÃO
+   ========================================= */
+header {
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  flex-wrap: nowrap;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.marca img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.marca-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--azul);
+}
+
+.marca-texto .subtitulo {
+  font-size: 10.5px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--rosa);
+  font-weight: 700;
+}
+
+#nav {
+  margin-left: 40px;
+}
+
+.menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 26px;
+  align-items: center;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--textoprincipal);
+  font-weight: 500;
+  font-size: 13.5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.menu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--rosa);
+  transition: width 0.3s ease-in-out;
+}
+
+.menu a:hover,
+.menu a.ativo {
+  color: var(--rosa);
+}
+
+.menu a:hover::after,
+.menu a.ativo::after {
+  width: 100%;
+}
+
+.menu-simbolo {
+  color: var(--azul);
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  line-height: 1;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-fechar {
+  display: none;
+}
+
+.menu-cta-mobile {
+  display: none;
+}
+
+/* =========================================
+   COMPONENTES COMPARTILHADOS (IMPACTO E INSTAGRAM)
+   ========================================= */
+.impacto-numeros {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.impacto-numero {
+  text-align: center;
+}
+
+.impacto-numero strong {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  color: var(--rosa);
+}
+
+.impacto-numero span {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--textosecundario);
+}
+
+.instagram-feed {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.instagram-feed h2 {
+  margin-bottom: 8px;
+}
+
+.instagram-feed-subtitulo {
+  color: var(--azul-escuro);
+  opacity: 0.8;
+  margin-bottom: 32px;
+}
+
+.instagram-feed .container {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* =========================================
+   FOOTER & WHATSAPP FLUTUANTE
+   ========================================= */
+footer {
+  background-color: var(--azul-escuro);
+  color: var(--textofooter);
+  padding: 40px 0;
+  text-align: center;
+}
+
+footer p {
+  color: var(--textofooter);
+  font-size: 14px;
+}
+
+.whatsapp-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.whatsapp-btn img {
+  width: 35px;
+  height: 35px;
+}
+
+/* =========================================
+   RESPONSIVO GLOBAL (HEADER, FOOTER, BASE)
+   ========================================= */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  #nav {
+    display: contents;
+  }
+
+  .menu-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(109, 23, 60, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 1998;
+  }
+
+  .menu-backdrop.active {
     opacity: 1;
-    padding: 40px 0;
+    pointer-events: auto;
+  }
+
+  .menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 78%;
+    max-width: 320px;
+    background: var(--azul-escuro);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 0;
+    padding: 70px 0 30px;
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+    z-index: 1999;
+    overflow-y: auto;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .menu.active {
+    transform: translateX(0);
+  }
+
+  .menu li {
+    width: 100%;
+  }
+
+  .menu a {
+    display: block;
+    padding: 16px 28px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+  }
+
+  .menu a::after {
+    display: none;
+  }
+
+  .menu a:hover,
+  .menu a.ativo {
+    background: rgba(255, 255, 255, 0.08);
+    color: #FF9FC4;
+  }
+
+  .menu-cta-mobile {
+    display: block;
+    margin: 20px 28px 0;
+    background: var(--rosa) !important;
+    color: #fff !important;
     text-align: center;
+    border-radius: 6px;
+    padding: 14px !important;
+  }
+
+  .menu-fechar {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    padding: 4px 8px;
+  }
+
+  .menu-simbolo {
+    display: flex;
+  }
+
+  .whatsapp-btn {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .whatsapp-btn img {
+    width: 30px;
+    height: 30px;
+  }
 }
 
-.projetos h2{
-    text-align: center;
-    margin-bottom: 40px;
-}
+@media (max-width: 380px) {
+  .container {
+    width: 94%;
+    padding: 0 12px;
+  }
 
+  .btn,
+  .btn-destaque {
+    padding: 12px 20px;
+    font-size: 11.5px;
+  }
+}
