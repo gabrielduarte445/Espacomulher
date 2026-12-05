@@ -1,169 +1,154 @@
-.noticias-lista {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-  margin-top: 30px;
+.quem-somos-hero {
+  background: linear-gradient(180deg, var(--creme) 0%, #FFFFFF 100%);
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--borda);
 }
 
-.noticia-card {
-  display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 28px;
-  background: #fff;
-  border: 1px solid var(--borda);
-  border-radius: 8px;
-  overflow: hidden;
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
-}
-
-.noticia-card:hover {
-  box-shadow: var(--sombra-suave);
-  transform: translateY(-3px);
-}
-
-.noticia-imagem {
-  position: relative;
-}
-
-.noticia-imagem img {
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  display: block;
-}
-
-.noticia-tag {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: var(--rosa);
-  color: #fff;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-  padding: 5px 12px;
-  border-radius: 20px;
-}
-
-.noticia-conteudo {
-  padding: 22px 22px 22px 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.noticia-data {
-  font-size: 12px;
-  color: var(--textosecundario);
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-  margin-bottom: 8px;
-}
-
-.noticia-conteudo h3 {
-  margin-bottom: 10px;
-}
-
-button.noticia-link {
-  display: inline-block;
-  align-self: flex-start;
-  margin-top: 10px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--rosa);
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-}
-
-button.noticia-link:hover {
-  color: var(--azul);
-  text-decoration: underline;
-}
-
-/* Modal de Notícia */
-.noticia-modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
+.quem-somos-hero .eyebrow {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
+  gap: 10px;
 }
 
-.noticia-modal.active {
-  display: flex;
+.quem-somos-hero .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--dourado);
 }
 
-.noticia-modal-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.6);
-}
-
-.noticia-modal-conteudo {
-  position: relative;
-  background: #fff;
-  max-width: 640px;
-  width: 90%;
-  max-height: 85vh;
-  overflow-y: auto;
-  border-radius: 12px;
-  padding: 32px;
-  z-index: 2001;
-}
-
-.noticia-modal-conteudo img {
-  width: 100%;
-  border-radius: 8px;
+.quem-somos-hero h1 {
+  font-size: clamp(32px, 5vw, 46px);
   margin-bottom: 16px;
 }
 
-.noticia-modal-conteudo .noticia-tag {
-  position: static;
-  display: inline-block;
-  margin-right: 10px;
+.quem-somos-intro {
+  max-width: 620px;
+  font-size: 16.5px;
+  color: var(--textosecundario);
+  line-height: 1.7;
 }
 
-.noticia-modal-conteudo h2 {
-  margin: 12px 0 16px;
+
+.pagina-quem-somos {
+  padding: 56px 0 90px;
+  background-color: #FAFAFA;
 }
 
-.noticia-modal-conteudo p {
-  margin-bottom: 14px;
-  line-height: 1.6;
+.quem-somos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
 }
 
-.noticia-modal-fechar {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  background: none;
-  border: none;
-  font-size: 20px;
-  cursor: pointer;
-  line-height: 1;
+.card-historia {
+  background-color: #FFFFFF;
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 12px 32px rgba(109, 23, 60, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-historia:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 38px rgba(109, 23, 60, 0.09);
+}
+
+.card-historia h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--azul);
+  margin-bottom: 18px;
+}
+
+.card-historia p {
+  font-size: 15.5px;
+  line-height: 1.8;
+  color: var(--textosecundario);
+}
+
+/* Citação dentro do card Nossa Missão */
+.citacao-destaque {
+  margin-top: 24px;
+  padding: 16px 20px;
+  background-color: var(--rosa-suave);
+  border-left: 4px solid var(--rosa);
+  border-radius: 0 10px 10px 0;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--azul-escuro);
+}
+
+.impacto-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin: 28px 0;
+}
+
+.impacto-card {
+  background: linear-gradient(135deg, var(--azul) 0%, var(--azul-escuro) 100%);
+  border-radius: 16px;
+  padding: 38px 24px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(109, 23, 60, 0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.impacto-card strong {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.1;
+}
+
+.impacto-card span {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 @media (max-width: 768px) {
-  .noticia-card {
+  .quem-somos-hero {
+    padding: 44px 0 32px;
+  }
+
+  .pagina-quem-somos {
+    padding: 36px 0 90px; /* Espaço extra pro botão flutuante do WhatsApp */
+  }
+
+  .quem-somos-grid,
+  .impacto-cards-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
-  .noticia-imagem img {
-    aspect-ratio: 16 / 9;
+  .impacto-cards-grid {
+    margin: 20px 0;
   }
 
-  .noticia-conteudo {
-    padding: 18px;
+  .card-historia {
+    padding: 26px 22px;
   }
 
-  .noticia-link {
-    min-height: 44px;
-    display: flex;
-    align-items: center;
+  .impacto-card {
+    padding: 28px 20px;
   }
 }
