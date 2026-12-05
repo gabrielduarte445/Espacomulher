@@ -1,186 +1,219 @@
+
+.transparencia-hero {
+  background: linear-gradient(180deg, var(--creme) 0%, #FFFFFF 100%);
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.transparencia-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.transparencia-hero .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--dourado);
+}
+
+.transparencia-hero h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  margin-bottom: 16px;
+}
+
+.transparencia-intro {
+  max-width: 620px;
+  font-size: 16.5px;
+  color: var(--textosecundario);
+  line-height: 1.7;
+}
+
+
 .secao-transparencia {
-  background-color: var(--fundoprincipal);
-  padding: 80px 0 50px;
-}
-
-.transparencia-header {
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto 50px auto;
-}
-
-.transparencia-header h1 {
-  font-size: 2.6rem;
-  color: var(--azul);
-  margin-bottom: 20px;
+  background-color: #FAFAFA;
+  padding: 56px 0 90px;
 }
 
 .acordeon-grupo {
-  width: 90%;
-  max-width: 900px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
 }
 
 .acordeon-item {
-  background-color: var(--fundoprincipal);
+  background-color: #FFFFFF;
   border: 1px solid var(--borda);
-  border-radius: 6px;
+  border-radius: 16px;
   overflow: hidden;
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
-  border-left: 4px solid var(--azul);
-}
-
-.acordeon-item:nth-of-type(2) {
-  border-left-color: var(--dourado);
-}
-
-.acordeon-item:nth-of-type(3) {
-  border-left-color: var(--rosa);
+  box-shadow: 0 8px 24px rgba(109, 23, 60, 0.04);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .acordeon-item[open] {
-  box-shadow: var(--sombra-suave);
+  box-shadow: 0 12px 32px rgba(109, 23, 60, 0.07);
 }
 
+/* Cabeçalho do Acordeão */
 .acordeon-titulo {
-  padding: 22px 28px;
+  padding: 20px 28px;
   font-family: "Montserrat", sans-serif;
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--textoprincipal);
+  letter-spacing: 0.8px;
+  color: var(--azul-escuro);
   cursor: pointer;
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 10px;
-  background-color: var(--fundoprincipal);
-  transition: background-color 0.2s ease;
+  gap: 14px;
+  background-color: #FFFFFF;
+  transition: background-color 0.25s ease;
 }
 
 .acordeon-titulo::-webkit-details-marker {
   display: none;
 }
 
-.acordeon-titulo i {
-  color: var(--rosa);
-  font-size: 1.1em;
-  width: 1.2em;
-  text-align: center;
-}
-
-.acordeon-titulo::after {
-  content: '+';
-  margin-left: auto;
-  font-size: 24px;
-  font-weight: 300;
-  color: var(--azul);
-}
-
 .acordeon-item[open] .acordeon-titulo {
   background-color: var(--creme);
-  color: var(--rosa);
   border-bottom: 1px solid var(--borda);
 }
 
-.acordeon-item[open] .acordeon-titulo::after {
-  content: '−';
+.acordeon-titulo:hover {
+  background-color: var(--rosa-suave);
+}
+
+/* Caixa do Ícone no Cabeçalho do Acordeão */
+.acordeon-icone {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(190, 29, 102, 0.14);
+  color: var(--rosa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  box-shadow: 0 2px 6px rgba(109, 23, 60, 0.05);
+}
+
+/* Seta Chevron à Direita */
+.acordeon-seta {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--azul);
+  transition: transform 0.25s ease;
+}
+
+.acordeon-item[open] .acordeon-seta {
+  transform: rotate(180deg);
 }
 
 .lista-downloads {
-  padding: 20px 28px;
+  padding: 6px 28px 14px;
+  background-color: #FFFFFF;
 }
 
 .lista-downloads li {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  padding: 16px 20px;
-  margin-bottom: 10px;
-  background-color: #FAFAFD;
-  border: 1px solid #EFEFFA;
-  border-radius: 6px;
-  transition: all 0.25s ease;
+  gap: 20px;
+  padding: 20px 6px;
+  border-bottom: 1px solid var(--borda);
+  transition: background-color 0.2s ease;
 }
 
 .lista-downloads li:last-child {
-  margin-bottom: 0;
+  border-bottom: none;
 }
 
-.lista-downloads li:hover {
-  background-color: var(--creme);
-  box-shadow: var(--sombra-suave);
-  transform: translateX(4px);
+.doc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .doc-nome {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 700;
   color: var(--textoprincipal);
-  flex: 1;
+  line-height: 1.4;
 }
 
 .doc-meta {
-  font-size: 11px;
+  font-size: 12.5px;
   color: var(--textosecundario);
 }
 
+/* Botão Pílula de Download */
 .btn-download {
-  background: var(--azul);
-  color: #fff;
-  padding: 9px 20px;
-  border-radius: 4px;
-  font-size: 12px;
+  background-color: var(--azul);
+  color: #FFFFFF;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-size: 11.5px;
   font-weight: 700;
   text-transform: uppercase;
+  letter-spacing: 0.7px;
   text-decoration: none;
   white-space: nowrap;
-  transition: background 0.2s ease;
+  box-shadow: 0 4px 12px rgba(190, 29, 102, 0.18);
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-download:hover {
-  background: var(--rosa);
+  background-color: var(--rosa);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(241, 61, 140, 0.28);
 }
 
+/* Nota de Rodapé da Seção */
 .transparencia-compromisso {
   text-align: center;
-  font-size: 13px;
+  font-size: 13.5px;
   font-style: italic;
   color: var(--textosecundario);
-  max-width: 540px;
-  margin: 0 auto 60px;
-  padding: 0 20px;
+  max-width: 560px;
+  margin: 40px auto 0;
 }
 
-@media (max-width: 768px) {
+
+@media (max-width: 640px) {
+  .transparencia-hero {
+    padding: 44px 0 32px;
+  }
+
+  .secao-transparencia {
+    padding: 36px 0 90px; /* Espaço extra pro botão flutuante do WhatsApp */
+  }
+
   .acordeon-titulo {
-    min-height: 44px;
-    padding: 18px 20px;
-    font-size: 13.5px;
+    padding: 16px 18px;
+    font-size: 13px;
+    gap: 12px;
   }
 
   .lista-downloads {
-    padding: 15px;
+    padding: 4px 18px 12px;
   }
 
   .lista-downloads li {
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
-  }
-
-  .lista-downloads li:hover {
-    transform: none;
+    gap: 14px;
+    padding: 18px 0;
   }
 
   .btn-download {
     width: 100%;
     text-align: center;
+    padding: 12px 20px;
   }
 }
