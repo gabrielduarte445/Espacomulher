@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/index.css">
     <title>Espaço Mulher São Gabriel</title>
-    <link rel="icon" href="/img/favicon.ico" sizes="any">
-    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <link rel="icon" href="img/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-6GXMHG671S"></script>
     <script>
@@ -20,143 +21,227 @@
 </head>
 <body>
     <header>
-            <div class="container header-container">            
+        <div class="container header-container">            
             <a href="index.html" class="marca">
-            <img src="img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
-            <span class="marca-texto">
-            <span class="logo">Espaço Mulher</span>
-            <span class="subtitulo">São Gabriel · Ba</span>
-            </span>
+                <img src="img/logo.jpg" alt="Símbolo Espaço Mulher de São Gabriel">
+                <span class="marca-texto">
+                    <span class="logo">Espaço Mulher</span>
+                    <span class="subtitulo">São Gabriel · Ba</span>
+                </span>
             </a>
             <nav id="nav">
-            <ul class="menu" id="menu">
-                <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
-                <li><a href="index.html" class="ativo">Home</a></li>
-                <li><a href="subsecoes/quem-somos.html">Quem somos</a></li>
-                <li><a href="subsecoes/parceiros.html">Parceiros</a></li>
-                <li><a href="subsecoes/noticias.html">Notícias</a></li>
-                <li><a href="subsecoes/transparencia.html">Transparência</a></li>
-                <li><a href="subsecoes/contato.html">Contato</a></li>
-                <li><a href="subsecoes/apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
-            </ul>
-            <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
+                <ul class="menu" id="menu">
+                    <li><button class="menu-fechar" id="menu-fechar" aria-label="Fechar menu">✕</button></li>
+                    <li><a href="index.html" class="ativo">Home</a></li>
+                    <li><a href="subsecoes/quem-somos.html">Quem somos</a></li>
+                    <li><a href="subsecoes/parceiros.html">Parceiros</a></li>
+                    <li><a href="subsecoes/noticias.html">Notícias</a></li>
+                    <li><a href="subsecoes/transparencia.html">Transparência</a></li>
+                    <li><a href="subsecoes/contato.html">Contato</a></li>
+                    <li><a href="subsecoes/apoiar.html" class="menu-cta-mobile">Como ajudar</a></li>
+                </ul>
+                <button class="menu-simbolo" id="menu-toggle" aria-label="Abrir menu">
                     ☰
-            </button>
+                </button>
             </nav>
-            </div>
-    </header>
-    <main>
-        <section class="banner">
-        <div class="banner-overlay">
-            <div class="container banner-content">
-                <h1>Transformando vidas<br> no <span>sertão baiano</span></h1>
-                <p>Acolhendo, fortalecendo e transformando a vida de mulheres no sertão baiano.</p>
-                <a href="subsecoes/contato.html" class="btn btn-destaque">Apoie essa causa</a>
-            </div>
         </div>
-        </section>
-        <section class="quem-somos">
-            <div class="container">
-                <h2>Quem somos</h2>
-                <p>O Espaço Mulher é uma organização da sociedade civil que atua no sertão baiano, oferecendo acolhimento, escuta e apoio a mulheres em situação de vulnerabilidade. Nosso trabalho nasce da necessidade de enfrentar a violência, fortalecer a autoestima e criar caminhos reais para a autonomia feminina. Mais do que assistência, construímos uma rede de cuidado, dignidade e transformação social.</p>
+    </header>
+
+    <main>
+        <!-- Banner Hero -->
+        <section class="banner">
+            <div class="banner-overlay">
+                <div class="container banner-content">
+                    <span class="banner-badge">São Gabriel · Bahia</span>
+                    <h1>Transformando vidas no <span>sertão baiano</span></h1>
+                    <p>Acolhendo, fortalecendo e transformando a vida de mulheres no sertão baiano.</p>
+                    <div class="banner-acoes">
+                        <a href="subsecoes/apoiar.html" class="btn-hero-primario">Apoie essa causa</a>
+                        <a href="subsecoes/quem-somos.html" class="btn-hero-secundario">Conheça nossa história</a>
+                    </div>
+                </div>
             </div>
         </section>
-        <div class="selos-credibilidade">
-            <span class="selo-item">✓ Utilidade Pública Municipal</span>
-            <span class="selo-item">✓ Selo Lilás — Governo da Bahia</span>
-          </div>
+
+        <!-- Quem Somos -->
+        <section class="quem-somos">
+            <div class="container quem-somos-grid">
+                <div class="quem-somos-texto">
+                    <span class="eyebrow">Quem somos</span>
+                    <h2>Uma rede de cuidado, dignidade e transformação social</h2>
+                    <p>O Espaço Mulher é uma organização da sociedade civil que atua no sertão baiano, oferecendo acolhimento, escuta e apoio a mulheres em situação de vulnerabilidade. Nosso trabalho nasce da necessidade de enfrentar a violência, fortalecer a autoestima e criar caminhos reais para a autonomia feminina. Mais do que assistência, construímos uma rede de cuidado, dignidade e transformação social.</p>
+                    <a href="subsecoes/quem-somos.html" class="btn-contorno">Ler nossa história completa</a>
+                </div>
+
+                <aside class="quem-somos-destaque">
+                    <div class="selo-badge">
+                        <i class="fa-regular fa-star"></i>
+                        <span>Utilidade Pública Municipal &amp; Selo Lilás BA</span>
+                    </div>
+                    <blockquote class="quem-somos-citacao">
+                        "Aqui, uma mulher nunca está sozinha."
+                    </blockquote>
+                    <p>Atuamos em São Gabriel - BA com escuta qualificada, orientação, rodas de conversa e ações de fortalecimento emocional e geração de renda.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Nossos Parceiros -->
         <section class="parceiros-home">
             <div class="container">
-                <span class="eyebrow">Quem torna isso possível</span>
-                <h2>Nossos parceiros</h2>
-                <p class="parceiros-intro">O Espaço Mulher só existe graças ao apoio de empresas, profissionais e pessoas que acreditam na nossa causa.</p>
+                <div class="parceiros-topo">
+                    <div>
+                        <span class="eyebrow">Quem torna isso possível</span>
+                        <h2>Nossos parceiros</h2>
+                        <p class="parceiros-intro">O Espaço Mulher só existe graças ao apoio de empresas, profissionais e pessoas que acreditam na nossa causa.</p>
+                    </div>
+                    <a href="subsecoes/parceiros.html" class="btn-parceiros-todos">Ver todos os parceiros</a>
+                </div>
 
                 <div class="parceiros-destaque">
-                <div class="parceiro-card">
-                    <img src="img/fai-faculdade.png" alt="Logo FAI Faculdade" class="parceiro-logo">
-                    <h3>FAI Faculdade</h3>
-                    <p>Convênio para cessão de estagiários dos cursos de fisioterapia, psicologia, agronomia e nutrição.</p>
-                </div>
+                    <div class="parceiro-card">
+                        <div class="parceiro-midia">
+                            <img src="img/fai-faculdade.png" alt="Logo FAI Faculdade">
+                        </div>
+                        <h3>FAI Faculdade</h3>
+                        <p>Convênio para cessão de estagiários dos cursos de fisioterapia, psicologia, agronomia e nutrição.</p>
+                    </div>
 
-                <div class="parceiro-card">
-                    <img src="img/radio-liderlogo.png" alt="Logo Rádio Líder FM 103.7" class="parceiro-logo">
-                    <h3>Rádio Líder FM 103.7</h3>
-                    <p>Apoio e divulgação de eventos e campanhas.</p>
-                </div>
-                <div class="parceiro-card">
-                    <img src="img/moveisirmaorosa.png" alt="Logo moveis irmaos Rosa" class="parceiro-logo">
-                    <h3>Móveis irmaos Rosa</h3>
-                    <p>Doação de móveis</p>
+                    <div class="parceiro-card">
+                        <div class="parceiro-midia">
+                            <img src="img/radio-liderlogo.png" alt="Logo Rádio Líder FM 103.7">
+                        </div>
+                        <h3>Rádio Líder FM 103.7</h3>
+                        <p>Apoio e divulgação de eventos e campanhas.</p>
+                    </div>
+
+                    <div class="parceiro-card">
+                        <div class="parceiro-midia">
+                            <img src="img/moveisirmaorosa.png" alt="Logo Móveis Irmãos Rosa">
+                        </div>
+                        <h3>Móveis Irmãos Rosa</h3>
+                        <p>Doação de móveis.</p>
+                    </div>
+
+                    <div class="parceiro-card">
+                        <div class="parceiro-midia">
+                            <img src="img/vivendas.png" alt="Logo Supermercado Vivendas">
+                        </div>
+                        <h3>Supermercado Vivendas</h3>
+                        <p>Pagamento de água e luz do Espaço.</p>
+                    </div>
                 </div>
             </div>
+        </section>
 
-                <a href="subsecoes/parceiros.html" class="btn-ver-todos">Ver todos os parceiros →</a>
-            </div>
-            </section>
+        <!-- Nossos Projetos -->
         <section class="nossos-projetos">
             <div class="container">
+                <span class="eyebrow">Frentes de atuação</span>
                 <h2>Nossos Projetos</h2>
+                <p class="projetos-intro">Iniciativas contínuas dedicadas à saúde, à proteção e à independência financeira das mulheres da nossa comunidade.</p>
+
                 <div class="cards">
-                   <div class="card">
-                    <h3>Rosas do Sertão</h3>
-                   <p>Apoiamos mulheres em tratamento contra o câncer que precisam se deslocar por longas distâncias em busca de atendimento. Oferecemos acolhimento, apoio emocional e mobilização de recursos para garantir mais dignidade durante esse processo.</p>
-                   <a href="projetos/rosas-do-sertao.html" class="btn">Saiba Mais</a>
-                    </div>
-                    <div class="card">
-                        <h3>Enfrentamento à Violência</h3>
-                        <p>Atuamos no acolhimento e orientação de mulheres vítimas de violência, promovendo escuta ativa, apoio e encaminhamentos necessários para a reconstrução de suas vidas com segurança e dignidade.</p>
-                        <a href="projetos/enfrentamentoaviolencia.html" class="btn">Saiba Mais</a>
-                    </div>
-                    <div class="card">
-                        <h3>Oficinas e Geração de Renda</h3>
-                        <p>Desenvolvemos atividades que fortalecem a autonomia financeira das mulheres, promovendo capacitação, geração de renda e valorização pessoal por meio da economia solidária.</p>
-                        <a href="projetos/oficinageracaorenda.html" class="btn">Saiba Mais</a>
-                    </div>
+                    <article class="card">
+                        <div>
+                            <div class="card-icone"><i class="fa-regular fa-heart"></i></div>
+                            <h3>Rosas do Sertão</h3>
+                            <p>Apoiamos mulheres em tratamento contra o câncer que precisam se deslocar por longas distâncias em busca de atendimento. Oferecemos acolhimento, apoio emocional e mobilização de recursos para garantir mais dignidade durante esse processo.</p>
+                        </div>
+                        <a href="projetos/rosas-do-sertao.html" class="card-link">Saiba mais →</a>
+                    </article>
+
+                    <article class="card">
+                        <div>
+                            <div class="card-icone"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h3>Enfrentamento à Violência</h3>
+                            <p>Atuamos no acolhimento e orientação de mulheres vítimas de violência, promovendo escuta ativa, apoio e encaminhamentos necessários para a reconstrução de suas vidas com segurança e dignidade.</p>
+                        </div>
+                        <a href="projetos/enfrentamentoaviolencia.html" class="card-link">Saiba mais →</a>
+                    </article>
+
+                    <article class="card">
+                        <div>
+                            <div class="card-icone"><i class="fa-regular fa-face-smile"></i></div>
+                            <h3>Oficinas e Geração de Renda</h3>
+                            <p>Desenvolvemos atividades que fortalecem a autonomia financeira das mulheres, promovendo capacitação, geração de renda e valorização pessoal por meio da economia solidária.</p>
+                        </div>
+                        <a href="projetos/oficinageracaorenda.html" class="card-link">Saiba mais →</a>
+                    </article>
                 </div>
             </div>
         </section>
+
+        <!-- Nosso Impacto (Banner em Degradê) -->
         <section class="impacto">
             <div class="container">
-                <h2>Nosso Impacto</h2>
-                <p>Ao longo da nossa trajetória, já impactamos centenas de mulheres por meio de ações de acolhimento, campanhas educativas e iniciativas de fortalecimento emocional e financeiro. Nosso trabalho gera transformação real, criando oportunidades e devolvendo dignidade a quem mais precisa.</p>
-                <div class="impacto-numeros">
-                <div class="impacto-numero"><strong class="numero-contador" data-alvo="500">+500</strong><span>Mulheres atendidas</span></div>
-                <div class="impacto-numero"><strong class="numero-contador" data-alvo="30">+30</strong><span>Ações realizadas</span></div>
-                <div class="impacto-numero"><strong class="numero-contador" data-alvo="10">+10</strong><span>Parcerias institucionais</span></div>
-                </div>
-            </div>
-        </section>
-        <section class="depoimentos">
-            <div class="container">
-                <h2>Depoimentos</h2>
-                <div class="depoimento-card">
-                    <div class="depoimento-texto">
-                        O Espaço Mulher foi fundamental na minha vida em um momento muito difícil. Aqui encontrei apoio, força e pessoas que realmente se importam. Hoje me sinto mais segura e confiante para seguir em frente.
+                <div class="impacto-banner">
+                    <div class="impacto-texto">
+                        <span class="eyebrow">Resultados que transformam</span>
+                        <h2>Nosso Impacto</h2>
+                        <p>Ao longo da nossa trajetória, já impactamos centenas de mulheres por meio de ações de acolhimento, campanhas educativas e iniciativas de fortalecimento emocional e financeiro. Nosso trabalho gera transformação real, criando oportunidades e devolvendo dignidade a quem mais precisa.</p>
                     </div>
 
-                <span class="depoimento-autor">Mulher atendida pelo projeto</span>
+                    <div class="impacto-numeros">
+                        <div class="impacto-numero">
+                            <strong class="numero-contador" data-alvo="500">+500</strong>
+                            <span>Mulheres atendidas</span>
+                        </div>
+                        <div class="impacto-numero">
+                            <strong class="numero-contador" data-alvo="30">+30</strong>
+                            <span>Ações realizadas</span>
+                        </div>
+                        <div class="impacto-numero">
+                            <strong class="numero-contador" data-alvo="10">+10</strong>
+                            <span>Parcerias institucionais</span>
+                        </div>
+                    </div>
                 </div>
-            
             </div>
         </section>
+
+        <!-- Depoimentos -->
+        <section class="depoimentos">
+            <div class="container">
+                <div class="depoimentos-header">
+                    <span class="eyebrow">Vozes da comunidade</span>
+                    <h2>Depoimentos</h2>
+                </div>
+
+                <div class="depoimento-card">
+                    <span class="depoimento-aspas" aria-hidden="true">“</span>
+                    <blockquote class="depoimento-texto">
+                        O Espaço Mulher foi fundamental na minha vida em um momento muito difícil. Aqui encontrei apoio, força e pessoas que realmente se importam. Hoje me sinto mais segura e confiante para seguir em frente.
+                    </blockquote>
+                    <span class="depoimento-autor">Mulher atendida pelo projeto</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
         <section class="cta">
             <div class="container">
-                <h2>Ajude a transformar vidas no sertão baiano</h2>
-                <p>Sua contribuição pode mudar vidas. Apoie o Espaço Mulher e ajude a fortalecer uma rede de acolhimento, cuidado e esperança para mulheres que precisam de apoio para recomeçar.</p>
-                <a href="subsecoes/contato.html" class="btn">Apoie essa causa</a>
+                <div class="cta-box">
+                    <span class="eyebrow">Faça parte dessa rede</span>
+                    <h2>Ajude a transformar vidas no sertão baiano</h2>
+                    <p>Sua contribuição pode mudar vidas. Apoie o Espaço Mulher e ajude a fortalecer uma rede de acolhimento, cuidado e esperança para mulheres que precisam de apoio para recomeçar.</p>
+                    <a href="subsecoes/apoiar.html" class="btn-hero-primario">Apoie essa causa</a>
+                </div>
             </div>
         </section>
     </main>
+
     <footer>
         <div class="container">
             <p>© 2026 Espaço Mulher São Gabriel · CNPJ 43.455.446/0001-13</p>
         </div>
     </footer>
-   <script src="javascript/base.js"></script>
-   <script src="javascript/index.js"></script>
+
+    <script src="javascript/base.js"></script>
+    <script src="javascript/index.js"></script>
 
     <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
-</a>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
 </body>
 </html>
