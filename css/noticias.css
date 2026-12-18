@@ -1,3 +1,6 @@
+/* =========================================
+   HERO / CABEÇALHO DA PÁGINA NOTÍCIAS
+   ========================================= */
 .noticias-hero {
   background: linear-gradient(180deg, var(--creme) 0%, #FFFFFF 100%);
   padding: 64px 0 48px;
@@ -30,6 +33,9 @@
   line-height: 1.7;
 }
 
+/* =========================================
+   GRID E CARDS DE NOTÍCIAS
+   ========================================= */
 .noticias {
   padding: 56px 0 90px;
   background-color: #FAFAFA;
@@ -145,6 +151,125 @@ button.noticia-link:hover {
   transform: translateX(3px);
 }
 
+/* =========================================
+   EMPTY STATE, LOADING E ERRO
+   ========================================= */
+.noticias-estado {
+  grid-column: 1 / -1;
+  background-color: #FFFFFF;
+  border: 1.5px dashed rgba(190, 29, 102, 0.28);
+  border-radius: 20px;
+  padding: 56px 28px;
+  text-align: center;
+  max-width: 680px;
+  width: 100%;
+  margin: 12px auto 0;
+  box-shadow: 0 10px 30px rgba(109, 23, 60, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.estado-icone {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: var(--rosa-suave);
+  border: 1px solid rgba(190, 29, 102, 0.14);
+  color: var(--rosa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.noticias-estado .eyebrow {
+  margin-bottom: 6px;
+}
+
+.noticias-estado h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  color: var(--azul-escuro);
+  margin-bottom: 12px;
+}
+
+.noticias-estado p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--textosecundario);
+  max-width: 500px;
+  margin-bottom: 28px;
+}
+
+.estado-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-estado-primario,
+.btn-estado-secundario {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: 50px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-estado-primario {
+  background-color: var(--rosa);
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 8px 20px rgba(241, 61, 140, 0.25);
+}
+
+.btn-estado-primario:hover {
+  background-color: var(--rosa-escuro);
+  transform: translateY(-2px);
+}
+
+.btn-estado-secundario {
+  background-color: var(--rosa-suave);
+  color: var(--azul);
+  border: 1px solid transparent;
+}
+
+.btn-estado-secundario:hover {
+  border-color: var(--azul);
+  background-color: #FFFFFF;
+}
+
+/* Spinner de Carregamento */
+.estado-spinner {
+  width: 44px;
+  height: 44px;
+  border: 3.5px solid var(--rosa-suave);
+  border-top-color: var(--rosa);
+  border-radius: 50%;
+  animation: girarSpinner 0.8s linear infinite;
+  margin-bottom: 18px;
+}
+
+@keyframes girarSpinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   MODAL DE LEITURA DA NOTÍCIA
+   ========================================= */
 .noticia-modal {
   display: none;
   position: fixed;
@@ -230,6 +355,9 @@ button.noticia-link:hover {
   color: #FFFFFF;
 }
 
+/* =========================================
+   RESPONSIVO (TABLET E MOBILE)
+   ========================================= */
 @media (max-width: 960px) {
   .noticias-lista {
     grid-template-columns: repeat(2, 1fr);
@@ -252,6 +380,14 @@ button.noticia-link:hover {
 
   .noticia-conteudo {
     padding: 20px;
+  }
+
+  .noticias-estado {
+    padding: 38px 20px;
+  }
+
+  .noticias-estado h3 {
+    font-size: 21px;
   }
 
   button.noticia-link {

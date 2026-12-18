@@ -1,77 +1,114 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const noticias = {
-    "1": {
-      tag: "Acolhimento",
-      data: "12 de junho de 2026",
-      titulo: "Ação de acolhimento fortalece mulheres da comunidade",
-      imagem: "../img/noticia1-acolhimento.jpg",
-      texto: `
-        <p>Realizamos um encontro voltado ao acolhimento e escuta ativa de mulheres em situação de vulnerabilidade, fortalecendo vínculos e reforçando o apoio coletivo.</p>
-        <p>A ação reuniu mulheres da comunidade de São Gabriel para um momento de escuta, troca e fortalecimento mútuo. Contamos com a presença de parceiros institucionais, que reforçaram o compromisso com a proteção e o cuidado das mulheres atendidas pelo Espaço Mulher.</p>
-        <p>Encontros como esse são parte fundamental do nosso trabalho: mais do que atendimento pontual, buscamos construir uma rede permanente de apoio, onde cada mulher se sinta ouvida, respeitada e nunca sozinha.</p>
-      `
-    },
-    "2": {
-      tag: "Acolhimento",
-      data: "12 de junho de 2026",
-      titulo: "Campanha solidária apoia mulheres em tratamento de saúde",
-      imagem: "../img/noticia2-saude-rosasdosertao.jpg",
-      texto: `
-        <p>Por meio de mobilização comunitária, conseguimos arrecadar recursos e apoio para mulheres que precisam se deslocar para tratamento médico. A ação contribuiu para garantir mais dignidade e cuidado durante esse processo.</p>
-        <p>A campanha faz parte das ações do grupo Rosas do Sertão, formado por mulheres em situação de vulnerabilidade social que enfrentam o câncer e precisam viajar cerca de 500 km até Salvador para tratamento.</p>
-        <p>Com o apoio da comunidade, foi possível oferecer suporte financeiro e emocional para que essas mulheres viajem com mais segurança e dignidade, sabendo que não estão sozinhas nessa jornada.</p>
-      `
-    },
-    "3": {
-      tag: "Acolhimento",
-      data: "12 de junho de 2026",
-      titulo: "Oficina promove autonomia e geração de renda",
-      imagem: "../img/noticia3-oficina-bordado.jpg",
-      texto: `
-        <p>Foi realizada uma oficina voltada à capacitação e geração de renda, incentivando o protagonismo feminino e a independência financeira. A atividade também fortaleceu a autoestima e a valorização pessoal das participantes.</p>
-        <p>As participantes tiveram a oportunidade de aprender técnicas práticas que podem se transformar em fonte de renda, dentro da proposta de economia solidária que o Espaço Mulher vem desenvolvendo em suas ações.</p>
-        <p>Iniciativas como essa reforçam nosso compromisso com a autonomia feminina, mostrando que capacitação e acolhimento caminham juntos na reconstrução da vida dessas mulheres.</p>
-      `
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+import { getFirestore, collection, getDocs, addDoc, query, orderBy } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAEz2OYirUQoUuoXuv_epXLeD6sW8YR1IA",
+  authDomain: "espacomulher-bb793.firebaseapp.com",
+  projectId: "espacomulher-bb793",
+  storageBucket: "espacomulher-bb793.firebasestorage.app",
+  messagingSenderId: "846170877390",
+  appId: "1:846170877390:web:fa5918d933220c0497cf9f",
+  measurementId: "G-YTRS76W3G5"
+};
+
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const listaContainer = document.getElementById("noticias-lista");
+const modal = document.getElementById("noticia-modal");
+const modalOverlay = document.getElementById("noticia-modal-overlay");
+const modalFechar = document.getElementById("noticia-modal-fechar");
+
+const modalImagem = document.getElementById("modal-imagem");
+const modalTag = document.getElementById("modal-tag");
+const modalData = document.getElementById("modal-data");
+const modalTitulo = document.getElementById("modal-titulo");
+const modalTexto = document.getElementById("modal-texto");
+
+// Guarda as notícias carregadas em memória para abrir no modal
+let noticiasCache = {};
+
+async function carregarNoticias() {
+  try {
+    // Busca os documentos ordenados pelo campo 'ordem' (decrescente: mais novas primeiro)
+    const q = query(collection(db, "noticias"), orderBy("ordem", "desc"));
+    const querySnapshot = await getDocs(q);
+
+    if (querySnapshot.empty) {
+      listaContainer.innerHTML = "<p>Nenhuma notícia publicada no momento.</p>";
+      return;
     }
-  };
 
-  const modal = document.getElementById('noticia-modal');
-  const modalOverlay = document.getElementById('noticia-modal-overlay');
-  const modalFechar = document.getElementById('noticia-modal-fechar');
+    listaContainer.innerHTML = ""; // Limpa o texto "Carregando..."
 
-  if (!modal) return;
+    querySnapshot.forEach((doc) => {
+      const dados = doc.data();
+      noticiasCache[doc.id] = dados;
 
-  function abrirNoticiaModal(id) {
-    const noticia = noticias[id];
-    if (!noticia) return;
+      const article = document.createElement("article");
+      article.className = "noticia-card";
 
-    document.getElementById('modal-imagem').src = noticia.imagem;
-    document.getElementById('modal-tag').innerText = noticia.tag;
-    document.getElementById('modal-data').innerText = noticia.data;
-    document.getElementById('modal-titulo').innerText = noticia.titulo;
-    document.getElementById('modal-texto').innerHTML = noticia.texto;
+      article.innerHTML = `
+        <div class="noticia-imagem">
+          <img src="${dados.imagem}" alt="${dados.titulo}">
+          <span class="noticia-tag">${dados.categoria || "Acolhimento"}</span>
+        </div>
+        <div class="noticia-conteudo">
+          <span class="noticia-data">${dados.data}</span>
+          <h3>${dados.titulo}</h3>
+          <p>${dados.resumo}</p>
+          <button class="noticia-link" data-id="${doc.id}">Leia mais →</button>
+        </div>
+      `;
 
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function fecharNoticiaModal() {
-    modal.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-
-  document.querySelectorAll('.noticia-link').forEach(botao => {
-    botao.addEventListener('click', () => {
-      abrirNoticiaModal(botao.getAttribute('data-noticia'));
+      listaContainer.appendChild(article);
     });
-  });
 
-  if (modalFechar) modalFechar.addEventListener('click', fecharNoticiaModal);
-  if (modalOverlay) modalOverlay.addEventListener('click', fecharNoticiaModal);
+    document.querySelectorAll(".noticia-link").forEach((botao) => {
+      botao.addEventListener("click", () => {
+        const id = botao.getAttribute("data-id");
+        abrirModal(noticiasCache[id]);
+      });
+    });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal.classList.contains('active')) {
-      fecharNoticiaModal();
-    }
-  });
+  } catch (erro) {
+    console.error("Erro ao buscar notícias no Firebase:", erro);
+    listaContainer.innerHTML = "<p>Não foi possível carregar as notícias no momento. Tente novamente mais tarde.</p>";
+  }
+}
+
+function abrirModal(noticia) {
+  if (!noticia) return;
+
+  modalImagem.src = noticia.imagem;
+  modalImagem.alt = noticia.titulo;
+  modalTag.textContent = noticia.categoria || "Acolhimento";
+  modalData.textContent = noticia.data;
+  modalTitulo.textContent = noticia.titulo;
+
+  // Transforma quebras de linha (\n) do banco em parágrafos <p>
+  const paragrafos = (noticia.textoCompleto || noticia.resumo)
+    .split("\n")
+    .filter(p => p.trim() !== "")
+    .map(p => `<p>${p}</p>`)
+    .join("");
+
+  modalTexto.innerHTML = paragrafos;
+  modal.classList.add("active");
+}
+
+function fecharModal() {
+  modal.classList.remove("active");
+}
+
+// Eventos para fechar o modal
+if (modalFechar) modalFechar.addEventListener("click", fecharModal);
+if (modalOverlay) modalOverlay.addEventListener("click", fecharModal);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && modal.classList.contains("active")) fecharModal();
 });
+
+
+
+carregarNoticias();

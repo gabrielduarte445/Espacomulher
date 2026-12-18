@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/noticias.css">
     <title>Notícias - Espaço Mulher São Gabriel</title>
@@ -60,47 +61,8 @@
         <!-- Grid de Notícias -->
         <section class="noticias">
             <div class="container">
-                <div class="noticias-lista">
-
-                    <article class="noticia-card">
-                        <div class="noticia-imagem">
-                            <img src="../img/noticia1-acolhimento.jpg" alt="foto com policiais sentados">
-                            <span class="noticia-tag">Acolhimento</span>
-                        </div>
-                        <div class="noticia-conteudo">
-                            <span class="noticia-data">12 de junho de 2026</span>
-                            <h3>Ação de acolhimento fortalece mulheres da comunidade</h3>
-                            <p>Realizamos um encontro voltado ao acolhimento e escuta ativa de mulheres em situação de vulnerabilidade, fortalecendo vínculos e reforçando o apoio coletivo.</p>
-                            <button class="noticia-link" data-noticia="1">Leia mais →</button>
-                        </div>
-                    </article>
-
-                    <article class="noticia-card">
-                        <div class="noticia-imagem">
-                            <img src="../img/noticia2-saude-rosasdosertao.jpg" alt="roda de dança">
-                            <span class="noticia-tag">Acolhimento</span>
-                        </div>
-                        <div class="noticia-conteudo">
-                            <span class="noticia-data">12 de junho de 2026</span>
-                            <h3>Campanha solidária apoia mulheres em tratamento de saúde</h3>
-                            <p>Por meio de mobilização comunitária, conseguimos arrecadar recursos e apoio para mulheres que precisam se deslocar para tratamento médico. A ação contribuiu para garantir mais dignidade e cuidado durante esse processo.</p>
-                            <button class="noticia-link" data-noticia="2">Leia mais →</button>
-                        </div>
-                    </article>
-
-                    <article class="noticia-card">
-                        <div class="noticia-imagem">
-                            <img src="../img/noticia3-oficina-bordado.jpg" alt="dança embaixo de uma estrura">
-                            <span class="noticia-tag">Acolhimento</span>
-                        </div>
-                        <div class="noticia-conteudo">
-                            <span class="noticia-data">12 de junho de 2026</span>
-                            <h3>Oficina promove autonomia e geração de renda</h3>
-                            <p>Foi realizada uma oficina voltada à capacitação e geração de renda, incentivando o protagonismo feminino e a independência financeira. A atividade também fortaleceu a autoestima e a valorização pessoal das participantes.</p>
-                            <button class="noticia-link" data-noticia="3">Leia mais →</button>
-                        </div>
-                    </article>
-
+                <div class="noticias-lista" id="noticias-lista">
+                    <p class="carregando-noticias">Carregando últimas ações...</p>
                 </div>
             </div>
         </section>
@@ -126,7 +88,7 @@
     </div>
 
     <script src="../javascript/base.js"></script>
-    <script src="../javascript/noticias.js"></script>
+    <script type="module" src="../javascript/noticias.js"></script>
     <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
     </a>
