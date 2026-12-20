@@ -48,19 +48,33 @@
     </header>
 
     <main>
-        <!-- Banner Hero -->
-        <section class="banner">
-            <div class="banner-overlay">
-                <div class="container banner-content">
-                    <span class="banner-badge">São Gabriel · Bahia</span>
-                    <h1>Transformando vidas no <span>sertão baiano</span></h1>
-                    <p>Acolhendo, fortalecendo e transformando a vida de mulheres no sertão baiano.</p>
-                    <div class="banner-acoes">
-                        <a href="subsecoes/apoiar.html" class="btn-hero-primario">Apoie essa causa</a>
-                        <a href="subsecoes/quem-somos.html" class="btn-hero-secundario">Conheça nossa história</a>
+        <!-- Banner Hero / Carrossel -->
+        <section class="banner" id="hero-carrossel" aria-label="Destaques">
+            <div class="carrossel-slides" id="carrossel-slides">
+                <!-- Slide padrão (fallback caso o banco esteja vazio ou sem internet) -->
+                <div class="carrossel-slide active" style="background-image: url('img/banner.jpeg');">
+                    <div class="banner-overlay">
+                        <div class="container banner-content">
+                            <span class="banner-badge">São Gabriel · Bahia</span>
+                            <h1>Transformando vidas no <span>sertão baiano</span></h1>
+                            <p>Acolhendo, fortalecendo e transformando a vida de mulheres no sertão baiano.</p>
+                            <div class="banner-acoes">
+                                <a href="subsecoes/apoiar.html" class="btn-hero-primario">Apoie essa causa</a>
+                                <a href="subsecoes/quem-somos.html" class="btn-hero-secundario">Conheça nossa história</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Controles (só aparecem quando há 2+ banners no Firebase) -->
+            <button type="button" class="carrossel-btn carrossel-prev" id="carrossel-prev" aria-label="Slide anterior" hidden>
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button type="button" class="carrossel-btn carrossel-next" id="carrossel-next" aria-label="Próximo slide" hidden>
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <div class="carrossel-dots" id="carrossel-dots" hidden></div>
         </section>
 
         <!-- Quem Somos -->
@@ -238,7 +252,7 @@
     </footer>
 
     <script src="javascript/base.js"></script>
-    <script src="javascript/index.js"></script>
+    <script type="module" src="javascript/index.js"></script>
 
     <a href="https://wa.me/5574999631468?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
